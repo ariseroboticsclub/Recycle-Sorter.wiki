@@ -1,7 +1,7 @@
 #Welcome to the Recycle-Sorter wiki!
 
 ##Goals right now:
-****-get communication between pi and arduino
+****-get communication between pi and arduino****
 
 ## Raspberry Pi set-up
 ****-password to log in is robot
