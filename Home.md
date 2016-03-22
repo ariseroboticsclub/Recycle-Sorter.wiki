@@ -11,6 +11,8 @@
 
 -only one microSD card has been formatted
 
+-Set up I2C http://blog.oscarliang.net/raspberry-pi-arduino-connected-i2c/
+
 ## Arduino set-up
 -have one Uno set up with the arm prototype running servos based on text commands
 
