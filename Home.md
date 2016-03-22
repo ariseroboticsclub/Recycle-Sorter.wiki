@@ -2,7 +2,8 @@
 
 ##Goals right now:
 
--get communication between pi and arduino
+-figured out how to get communication between pi and arduino
+-play with OpenCV and picam on rpi
 
 ## Raspberry Pi set-up
 -password to log in is robot
