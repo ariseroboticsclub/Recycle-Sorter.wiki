@@ -1,7 +1,7 @@
 #Welcome to the Recycle-Sorter wiki!
 
 ##Goals right now:
--get contouring or templating OpenCV libraries to work and detect our tims cup/plastic bottle/aluminium can
+-get template matching OpenCV libraries to work and detect our tims cup/plastic bottle/aluminium can
 
 ## Raspberry Pi set-up
 -password to log in is robot
