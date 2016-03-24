@@ -12,6 +12,8 @@
 
 -Finished set up with I2C http://blog.oscarliang.net/raspberry-pi-arduino-connected-i2c/
 
+-finished pi camera set up (took some pictures)
+
 -finished getting template images for use with OpenCV
 
 ## Arduino set-up
