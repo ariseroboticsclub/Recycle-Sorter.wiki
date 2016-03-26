@@ -17,6 +17,7 @@ We are almost there...just a little bit left!
 * use [match shape](http://opencv-python-tutroals.readthedocs.org/en/latest/py_tutorials/py_imgproc/py_contours/py_contours_more_functions/py_contours_more_functions.html) tutorial to compare our binary shape and new image taken by PiCamera (you may have to do binary image processing on new PiCamera image)
 * investigate other alternatives, if need be
 * check out sample code under /home/arise/arise/Recycle-Sorter/testing_opencv folder, examples are mostly from [OpenCV](http://opencv-python-tutroals.readthedocs.org/en/latest/index.html), use the opencv_image.py script to take image using PiCamera and save via OpenCV
+*to use the matplotlib graphing thingy, make sure you have installed these libraries: matplotlib, pyserial, vpython, drawnow
 
 ### Electrical - Arduino
 * integrate servos with push buttons; use 1 button to represent insertion of can, 1 button to represent insertion of glass, and so on...
