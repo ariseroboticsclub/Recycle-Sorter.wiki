@@ -23,6 +23,7 @@ http://blog.oscarliang.net/raspberry-pi-arduino-connected-i2c/
 * to use the matplotlib graphing thingy, make sure you have installed these libraries: matplotlib, pyserial, vpython, drawnow
 * to check which port the arduino is hooked up on the pi, open the arduino IDE
 * to open the arduino IDE, use root instead of the normal way - sudo arduino
+* then, change the usb port in the python code (matplotlibtest.py)
 * after the arduino is running, run the python code that makes the graph - sudo python matplotlibtest.py
 * here's how it works: the arduino is gonna send an array of three numbers separated by a comma (currently through serial but there's a problem with insufficient power supply on the arduino). the python code receives it and slice it up, remove the comma and retrieve those three values. those three values are what the graph is gonna be made of.
 * possible solution: instead of usb serial, use i2c. but the code's gonna need a lot of changes.
