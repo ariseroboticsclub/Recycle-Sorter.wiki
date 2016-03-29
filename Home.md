@@ -4,6 +4,9 @@ DEADLINE for [Design Day](https://engineering.uottawa.ca/design-day): Tuesday, M
 
 We are almost there...just a little bit left!
 
+http://blog.oscarliang.net/raspberry-pi-arduino-connected-i2c/
+
+
 ## Goals right now:
 
 ### Mechanical
