@@ -4,6 +4,7 @@
 
 ### How to use Raspberry Pi Software (All on GitHub)
 *Everything to do with CannyEdgeDetection and Contours is in the Experiments folder
+
 *The script for making the camera take a picture is in the root (not in any folder)
 
 ### Layout - Software - Raspberry Pi
@@ -13,7 +14,8 @@
     -were drawn after CannyEdgeDetection 
 * use [match shape](http://opencv-python-tutroals.readthedocs.org/en/latest/py_tutorials/py_imgproc/py_contours/py_contours_more_functions/py_contours_more_functions.html) tutorial to compare our binary shape and new image taken by PiCamera
     -had an array of contours but comparing them will not work because each contour is a few pixels on some edge of the container
-    -this means the whole contour you see in the file 
+
+    -this means the whole contour you see in the blue line is not the contour. It is made of many contours. 
 * Try out Haar Cascades
 * check out sample code under /home/arise/arise/Recycle-Sorter/testing_opencv folder, examples are mostly from [OpenCV](http://opencv-python-tutroals.readthedocs.org/en/latest/index.html), use the opencv_image.py script to take image using PiCamera and save via OpenCV
 
