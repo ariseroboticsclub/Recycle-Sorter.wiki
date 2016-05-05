@@ -7,6 +7,20 @@
 
 *The script for making the camera take a picture is in the root (not in any folder)
 
+*Have a look at opencv_image.py to find out how to take a picture with the picamera with code 
+
+****If using Contours: make a new class for all the opencv stuff that contains:
+
+*1. Image capture (in opencv_image.py use imwrite() to make the png file)*
+
+*2. Convert picture to greyscale which creates a new image
+
+*3. Make the contours on the new greyscale imagefile
+
+*4. Try some algorithm, making drawing to match the contour and the shapes (different from below)
+
+*5. Refer to problems with processing contours below 
+
 ### Layout - Software - Raspberry Pi
 * (done) binary representation (black & white / grayscale) of cups/cans/bottles using OpenCV & PiCamera
     - used OpenCV black magic to create greyscale images (required for CannyEdgeDectection in OpenCV library)
